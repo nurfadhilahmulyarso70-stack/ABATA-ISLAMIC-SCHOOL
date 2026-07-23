@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alur Pembelajaran - Kelas 1</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Load FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configure Tailwind Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            green: {
+                                50: '#f0fdf4',
+                                100: '#dcfce7',
+                                500: '#22c55e',
+                                600: '#16a34a',
+                                700: '#15803d',
+                                800: '#166534',
+                            },
+                            orange: {
+                                50: '#fff7ed',
+                                100: '#ffedd5',
+                                500: '#f97316',
+                                600: '#ea580c',
+                                700: '#c2410c',
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Print Styles for generating high-quality PDFs */
+        @media print {
+            body {
+                background-color: white !important;
+                font-size: 11pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-break-avoid {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            .print-page-break {
+                page-break-before: always;
+            }
+            /* Ensure background colors and gradients appear in PDF */
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            /* Simplify shadows for cleaner print */
+            .shadow-lg, .shadow-md {
+                box-shadow: none !important;
+                border: 1px solid #e2e8f0 !important;
+            }
+            main {
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+        }
+        
+        /* Custom scrollbar for web view */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f0fdf4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16a34a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #15803d;
+        }
+    </style>
+</head>
+<body class="bg-brand-green-50 text-gray-800 antialiased selection:bg-brand-orange-500 selection:text-white">
+
+    <header class="bg-white shadow-md sticky top-0 z-50 no-print border-b-4 border-brand-orange-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-brand-green-100 text-brand-green-700 p-2 rounded-lg">
+                    <i class="fa-solid fa-seedling text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg text-brand-green-800 leading-tight">Portal Orang Tua</h1>
+                    <p class="text-xs text-gray-500 font-medium">Informasi Alur Pembelajaran Kelas 1</p>
+                </div>
+            </div>
+            <button onclick="window.print()" class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white px-5 py-2 rounded-full shadow transition duration-200 flex items-center gap-2 font-medium text-sm">
+                <i class="fa-solid fa-file-pdf"></i>
+                <span>Cetak / Simpan PDF</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        
+        <section class="bg-gradient-to-br from-brand-green-600 to-brand-green-800 rounded-2xl p-8 text-white shadow-lg relative overflow-hidden print-break-avoid">
+            <!-- Decorative circle -->
+            <div class="absolute -right-20 -top-20 w-64 h-64 bg-white opacity-10 rounded-full blur-2xl"></div>
+            
+            <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-5">
+                    <div class="bg-brand-orange-500/20 p-3 rounded-full hidden sm:block">
+                        <i class="fa-solid fa-hand-holding-heart text-2xl text-brand-orange-400"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-bold font-serif mb-2" dir="rtl">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</h2>
+                        <h2 class="text-base sm:text-lg font-medium text-brand-green-100">Assalamu'alaikum warahmatullahi wabarakatuh, Ayah dan Bunda...</h2>
+                    </div>
+                </div>
+                <p class="text-brand-green-50 mb-4 text-lg leading-relaxed">
+                    Dokumen ini disusun agar Ayah dan Bunda dapat memahami rangkaian kegiatan pembelajaran berbasis proyek yang akan dilakukan ananda. Melalui pendekatan ini, kami memberikan penekanan penting bahwa:
+                </p>
+                <div class="bg-white/20 backdrop-blur-sm border border-white/30 rounded-xl p-5 border-l-4 border-l-brand-orange-500">
+                    <p class="font-semibold text-lg text-white">
+                        <i class="fa-solid fa-diagram-project mr-2 text-brand-orange-500"></i>
+                        Semua mata pelajaran beserta tujuan pembelajarannya saling terintegrasi dan teralir secara harmonis di dalam setiap aktivitas proyek ini.
+                    </p>
+                </div>
+                <p class="mt-4 text-sm text-brand-green-100 italic">
+                    Ananda tidak belajar mata pelajaran secara terpisah, melainkan menggunakannya sebagai alat untuk menyelesaikan tantangan nyata di proyek ini.
+                </p>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Informasi Utama -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 print-break-avoid border-t-4 border-t-brand-green-500">
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4"><i class="fa-solid fa-tag mr-2"></i>Konteks Proyek</h3>
+                <ul class="space-y-3">
+                    <li class="flex justify-between border-b border-gray-50 pb-2">
+                        <span class="text-gray-500">Kelas</span>
+                        <span class="font-semibold text-brand-green-800">1 (Satu)</span>
+                    </li>
+                    <li class="flex justify-between border-b border-gray-50 pb-2">
+                        <span class="text-gray-500">Tema</span>
+                        <span class="font-semibold text-brand-green-800">Interaksi</span>
+                    </li>
+                    <li class="flex justify-between border-b border-gray-50 pb-2">
+                        <span class="text-gray-500">Sub Tema</span>
+                        <span class="font-semibold text-brand-green-800">Pertemanan</span>
+                    </li>
+                    <li class="flex justify-between border-b border-gray-50 pb-2">
+                        <span class="text-gray-500">Topik</span>
+                        <span class="font-semibold text-brand-green-800">Emosi</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span class="text-gray-500">Sub Topik</span>
+                        <span class="font-semibold text-brand-green-800">Perasaan</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Jadwal -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 print-break-avoid border-t-4 border-t-brand-orange-500">
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4"><i class="fa-regular fa-calendar-days mr-2"></i>Waktu Pelaksanaan</h3>
+                <div class="mb-3">
+                    <span class="block text-gray-500 text-sm mb-1">Alokasi Waktu:</span>
+                    <span class="inline-block bg-brand-orange-100 text-brand-orange-700 font-bold px-3 py-1 rounded-full text-sm">4 Pekan</span>
+                </div>
+                <div>
+                    <span class="block text-gray-500 text-sm mb-2">Tanggal:</span>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm font-medium text-gray-700"><i class="fa-solid fa-check text-brand-green-500"></i> 27 - 31 Juli 2026</li>
+                        <li class="flex items-center gap-2 text-sm font-medium text-gray-700"><i class="fa-solid fa-check text-brand-green-500"></i> 3 - 7 Agustus 2026</li>
+                        <li class="flex items-center gap-2 text-sm font-medium text-gray-700"><i class="fa-solid fa-check text-brand-green-500"></i> 10 - 14 Agustus 2026</li>
+                        <li class="flex items-center gap-2 text-sm font-medium text-gray-700"><i class="fa-solid fa-check text-brand-green-500"></i> 24 - 28 Agustus 2026</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Judul Proyek -->
+            <div class="bg-brand-green-700 rounded-xl shadow-sm p-6 text-white print-break-avoid flex flex-col justify-center relative overflow-hidden">
+                <div class="absolute right-0 bottom-0 opacity-10">
+                    <i class="fa-solid fa-shop text-9xl"></i>
+                </div>
+                <h3 class="text-brand-green-200 text-sm font-bold uppercase tracking-wider mb-2 relative z-10">Judul Proyek</h3>
+                <h2 class="text-3xl font-extrabold mb-4 relative z-10">Pasar Mini Berkah</h2>
+                <p class="text-brand-green-50 text-sm relative z-10">Simulasi perdagangan Islami yang berlandaskan Tauhid: menanamkan keyakinan bahwa Allah Sang Pemberi Rezeki, serta melatih kejujuran, kemandirian, dan etika berbisnis sejak dini.</p>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 print-break-avoid">
+            <h2 class="text-xl font-bold text-brand-green-800 mb-4 border-b-2 border-brand-green-100 pb-2">
+                <i class="fa-solid fa-circle-info text-brand-orange-500 mr-2"></i>Deskripsi Proyek: Bekerja dan Berniaga dalam Bingkai Tauhid
+            </h2>
+            <div class="text-gray-700 space-y-4 text-justify leading-relaxed">
+                <p>
+                    Segala sesuatu yang ada di langit dan di bumi pada hakikatnya adalah milik Allah Subhanahu Wa Ta'ala. Dalam kesehariannya, anak-anak kita sering berinteraksi dengan dunia jual-beli. Namun, penting bagi mereka untuk menyadari bahwa <strong>kegiatan ekonomi bukanlah sekadar hitungan matematis tentang untung dan rugi, melainkan bentuk ibadah dan ikhtiar yang terikat erat dengan keyakinan Tauhid.</strong>
+                </p>
+                <p>
+                    Melalui proyek "Pasar Mini Berkah", ananda diajak untuk melakukan penyelidikan nyata mengenai operasional sebuah pasar dengan landasan keimanan. Kami ingin menanamkan kesadaran bahwa Allahlah Ar-Razzaq (Maha Pemberi Rezeki). Harta dan rezeki yang kita cari harus dijemput dengan cara yang diridhai-Nya, melalui perdagangan yang jujur, adil, sehat, dan bebas dari unsur penipuan.
+                </p>
+                <p>
+                    Dalam simulasi ini, anak-anak diajarkan bahwa <strong>setiap proses transaksi diawasi oleh Allah (Ar-Raqib) dan diketahui oleh-Nya (Al-'Alim)</strong>. Hal ini memupuk <em>muraqabah</em> (kesadaran senantiasa diawasi Allah), sehingga mereka terdorong untuk menjauhi kecurangan, menimbang dengan adil, dan berkata jujur saat menjadi penjual maupun pembeli.
+                </p>
+                <div class="bg-brand-orange-50 p-4 rounded-lg border border-brand-orange-100 text-brand-orange-800 font-medium">
+                    <i class="fa-solid fa-quote-left mr-2 text-brand-orange-400 opacity-50"></i>
+                    Proyek ini mensimulasikan "Bermain Peran Perdagangan Islami". Anak tidak hanya mengasah literasi finansial dasar dan kecakapan sosial, tetapi yang paling utama adalah menjadikan aktivitas jual beli sebagai sarana mengamalkan nilai-nilai Tauhid dan meneladani akhlak Rasulullah SAW dalam berdagang.
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 print-page-break">
+            
+            <!-- Dimensi Profil Lulusan -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 print-break-avoid">
+                <h2 class="text-lg font-bold text-brand-green-800 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-user-graduate text-brand-orange-500"></i> Dimensi Profil Lulusan
+                </h2>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-green-100 text-brand-green-600 rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs"><i class="fa-solid fa-star"></i></div>
+                        <span class="text-gray-700 text-sm">Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-green-100 text-brand-green-600 rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs"><i class="fa-solid fa-users"></i></div>
+                        <span class="text-gray-700 text-sm">Kolaboratif.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-green-100 text-brand-green-600 rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs"><i class="fa-solid fa-brain"></i></div>
+                        <span class="text-gray-700 text-sm">Bernalar kritis.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-green-100 text-brand-green-600 rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs"><i class="fa-regular fa-comments"></i></div>
+                        <span class="text-gray-700 text-sm">Komunikatif.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- SDGs -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 print-break-avoid">
+                <h2 class="text-lg font-bold text-brand-green-800 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-globe text-brand-orange-500"></i> Target SDGs
+                </h2>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-orange-100 text-brand-orange-600 rounded w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">4</div>
+                        <span class="text-gray-700 text-sm">Pendidikan berkualitas.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-orange-100 text-brand-orange-600 rounded w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">8</div>
+                        <span class="text-gray-700 text-sm">Pekerjaan layak dan pertumbuhan ekonomi.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-orange-100 text-brand-orange-600 rounded w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">12</div>
+                        <span class="text-gray-700 text-sm">Konsumsi dan produksi yang bertanggung jawab.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-orange-100 text-brand-orange-600 rounded w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">16</div>
+                        <span class="text-gray-700 text-sm">Perdamaian, keadilan, dan kelembagaan yang tangguh.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="bg-brand-orange-100 text-brand-orange-600 rounded w-6 h-6 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">17</div>
+                        <span class="text-gray-700 text-sm">Kemitraan untuk mencapai tujuan.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Asmaul Husna -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 print-break-avoid md:col-span-3 lg:col-span-1">
+                <h2 class="text-lg font-bold text-brand-green-800 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-moon text-brand-orange-500"></i> Nilai Asmaul Husna
+                </h2>
+                <div class="space-y-4">
+                    
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلْعَلِيمُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Mengetahui)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Murid belajar jujur karena Allah mengetahui setiap niat, perkataan, dan perbuatan saat bertransaksi.</p>
+                    </div>
+                    
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلرَّقِيبُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Mengawasi)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Ini menguatkan sikap jujur saat menghitung uang, berkata benar, dan tidak menipu.</p>
+                    </div>
+                    
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلْعَدْلُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Adil)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Sangat sesuai dengan nilai jual beli yang adil, tidak curang, dan tidak merugikan orang lain.</p>
+                    </div>
+
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلْبَصِيرُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Melihat)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Anak memahami bahwa semua perilaku dalam jual beli dilihat oleh Allah sehingga harus santun dan amanah.</p>
+                    </div>
+
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلرَّحِيمُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Menyayangi)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Murid melayani pembeli dengan ramah, sopan, dan penuh kasih sayang.</p>
+                    </div>
+
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱللَّطِيفُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Lembut)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Murid bersyukur atas rezeki yang Allah berikan serta menghargai setiap hasil usaha yang dilakukan dengan jujur.</p>
+                    </div>
+
+                    <div class="border-l-2 border-brand-green-300 pl-3">
+                        <p class="font-bold text-brand-green-700 font-serif text-lg" dir="rtl">ٱلصَّبُورُ <span class="font-sans text-sm font-semibold text-gray-700"> (Maha Sabar)</span></p>
+                        <p class="text-xs text-gray-600 mt-1">Melatih kesabaran saat menunggu giliran, menghitung uang dengan teliti, melayani pembeli, dan menyelesaikan transaksi hingga selesai.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-8 print-page-break">
+            <div class="text-center mb-8 print-break-avoid">
+                <h2 class="text-2xl font-bold text-brand-green-800">Tujuan Pembelajaran (Mata Pelajaran)</h2>
+                <p class="text-gray-500 mt-2">Setiap target berikut terintegrasi langsung dalam aktivitas Pasar Mini Berkah</p>
+                <div class="w-24 h-1 bg-brand-orange-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Matematika -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Matematika</span>
+                        <i class="fa-solid fa-calculator text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Melakukan secara efektif perhitungan bilangan cacah yang diketahui.</li>
+                        <li>Menjelaskan bilangan cacah yang diketahui.</li>
+                        <li>Menghitung bilangan cacah.</li>
+                        <li>Memecahkan nilai tempat yang disebutkan.</li>
+                        <li>Menjelaskan nilai tempat yang diketahui.</li>
+                        <li>Mengidentifikasi nilai tempat.</li>
+                    </ul>
+                </div>
+
+                <!-- Bahasa Indonesia -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Bahasa Indonesia</span>
+                        <i class="fa-solid fa-book-open text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Menerapkan teks aural dari media audio.</li>
+                        <li>Menjelaskan teks aural dari media audio.</li>
+                        <li>Mengidentifikasi teks aural dari media audio.</li>
+                        <li>Melakukan secara efektif informasi yang didengar melalui instruksi lisan.</li>
+                        <li>Menjelaskan informasi yang didengar melalui instruksi lisan.</li>
+                        <li>Mengidentifikasi informasi yang didengar melalui instruksi lisan.</li>
+                    </ul>
+                </div>
+
+                <!-- Pendidikan Pancasila -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Pendidikan Pancasila</span>
+                        <i class="fa-solid fa-star text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Membuat bendera negara sebagai bentuk pengenalan simbol kebangsaan.</li>
+                        <li>Menjelaskan bendera negara.</li>
+                        <li>Mendefinisikan bendera negara.</li>
+                    </ul>
+                </div>
+
+                <!-- Mentoring -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Mentoring</span>
+                        <i class="fa-solid fa-hands-holding-child text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Mengidentifikasi tanda-tanda kebesaran Allah melalui ciptaan-Nya di lingkungan sekitar.</li>
+                        <li>Menjelaskan bahwa seluruh alam merupakan ciptaan Allah.</li>
+                        <li>Mengenali contoh perbuatan yang dapat merusak akidah.</li>
+                        <li>Menyebutkan gambaran sederhana tentang surga.</li>
+                        <li>Mengenali kemukjizatan Al-Qur'an melalui kisah para nabi.</li>
+                    </ul>
+                </div>
+
+                <!-- PAI -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Pendidikan Agama Islam</span>
+                        <i class="fa-solid fa-mosque text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Menerapkan akhlak yang baik kepada diri dan orang lain sebagai bentuk implementasi akhlak terhadap Allah.</li>
+                        <li>Menjelaskan akhlak terhadap Allah.</li>
+                        <li>Mendefinisikan akhlak terhadap Allah.</li>
+                    </ul>
+                </div>
+
+                <!-- Bahasa Sunda -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Bahasa Sunda</span>
+                        <i class="fa-solid fa-comments text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Mengenali huruf, kata, dan gambar pada bacaan sederhana.</li>
+                        <li>Melafalkan kosakata dan kalimat sederhana dengan lafal yang tepat.</li>
+                        <li>Menjawab pertanyaan sederhana menggunakan bahasa Sunda yang santun.</li>
+                    </ul>
+                </div>
+
+                <!-- Seni Rupa -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>Seni Rupa</span>
+                        <i class="fa-solid fa-palette text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Mengenali unsur garis pada benda di sekitar.</li>
+                        <li>Mengidentifikasi bentuk dan warna pada benda di lingkungan sekitar.</li>
+                        <li>Menjelaskan unsur-unsur rupa yang ditemukan pada karya sederhana.</li>
+                    </ul>
+                </div>
+
+                <!-- PJOK -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition print-break-avoid">
+                    <h3 class="text-lg font-bold text-brand-green-700 border-b border-brand-green-100 pb-3 mb-4 flex justify-between items-center">
+                        <span>PJOK</span>
+                        <i class="fa-solid fa-person-running text-brand-orange-400"></i>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700 list-disc list-outside ml-4">
+                        <li>Menerapkan gerak fundamental dalam berbagai situasi gerak yang berbeda.</li>
+                        <li>Menjelaskan berbagai cara gerak fundamental.</li>
+                        <li>Mendefinisikan gerak fundamental.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        
+        <footer class="text-center py-8 text-gray-500 text-sm mt-8 border-t border-brand-green-200 print-break-avoid">
+            <p>Terima kasih atas dukungan Ayah dan Bunda dalam proses belajar ananda.</p>
+            <p class="mt-1">Dokumen ini merupakan Panduan Alur Pembelajaran Kelas 1 - Disusun secara terintegrasi.</p>
+        </footer>
+
+    </main>
+</body>
+</html>
